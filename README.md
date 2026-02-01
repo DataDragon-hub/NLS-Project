@@ -1,6 +1,6 @@
 # NLS Voice Assistant (Docker + Web UI)
-   
-# Source code: https://github.com/DataDragon-hub/NLS-Project
+
+### Source code: https://github.com/DataDragon-hub/NLS-Project
 
 This project implements a local, privacy-preserving voice assistant for:
 - Weather queries
