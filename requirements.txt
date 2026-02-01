@@ -1,0 +1,26 @@
+# whisper
+# torch
+# TTS
+# sounddevice
+# wavio
+# requests
+# pandas      
+
+# sounddevice
+# numpy
+# requests
+# wavio
+# pyttsx3
+# openai-whisper
+# torch --index-url https://download.pytorch.org/whl/cpu
+
+numpy==1.26.4
+requests==2.32.3
+sounddevice==0.5.5
+wavio==0.0.9
+pyttsx3==2.99
+openai-whisper==20250625
+
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9

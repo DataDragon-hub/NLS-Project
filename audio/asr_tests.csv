@@ -1,0 +1,8 @@
+id,audio,reference
+1,audio/input_s1.wav,what will the weather be like today in marburg
+2,audio/input_s2.wav,what will the weather be on friday in frankfurt
+3,audio/input_s3.wav,will it rain there on saturday
+4,audio/input_s4.wav,where is my next appointment
+5,audio/input_s5.wav,add an appointment titled xyz for the 12th of january
+6,audio/input_s6.wav,delete the previously created appointment
+7,audio/input_s7.wav,change the place for my appointment tomorrow
